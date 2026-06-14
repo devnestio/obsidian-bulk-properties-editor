@@ -1,0 +1,11 @@
+{
+  "id": "bulk-properties-editor",
+  "name": "Bulk Properties Editor",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Edit YAML frontmatter properties of multiple notes at once using a spreadsheet-like interface.",
+  "author": "devnestio",
+  "authorUrl": "https://github.com/devnestio",
+  "fundingUrl": "https://ko-fi.com/devnestio",
+  "isDesktopOnly": false
+}
